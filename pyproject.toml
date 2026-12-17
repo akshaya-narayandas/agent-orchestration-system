@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-orchestration-system"
+version = "0.1.0"
+description = "In-process multi-agent task orchestration with capability routing, validated tools, retries, timeouts, and an execution trace."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Akshaya Narayandas" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["agent_orchestration"]
